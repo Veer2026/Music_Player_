@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+         <img src="img/img1.jpg" alt="" id="image">
+         <marquee behavior="loop" id="title" direction="left">Good Morning</marquee>
+         <audio controls id="audio" src="music/Aapke_Pyaar_Mein___Alka_Yagnik___Evergreen_Love_Song___Raaz___2002(0).m4a" ></audio>
+        <div id="buttons">
+            <i class="fa-solid fa-backward" onclick="pre()"></i>
+            <i class="fa-solid fa-play" id="play" id="pl" onclick="mPlay()"></i>
+            <i class="fa-solid fa-pause" id="pause" id="pa" onclick="mPause()"></i>
+            <i class="fa-solid fa-forward" onclick="nxt()"></i>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

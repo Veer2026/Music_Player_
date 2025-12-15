@@ -1,0 +1,36 @@
+.container{
+    height: 400px;
+    width: 300px;
+    border: 2px solid salmon;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 20px;
+    margin: auto;
+}
+#image{
+    height: 250px;
+    width: 250px;
+    border-radius: 50%;
+    border: 1px solid salmon;
+    
+}
+#buttons{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    
+}
+marquee{
+    font-size: 20px;
+}
+i{
+    font-size: 25px;
+}
+#audio{
+    display: none;
+}
+#pause{
+    display: none;
+}
